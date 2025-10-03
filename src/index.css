@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  color-scheme: dark;
+  color: hsl(210, 40%, 98%);
+  background-color: hsl(220, 26%, 14%);
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: hsl(220, 26%, 14%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary-dark text-white font-medium py-3 px-6 rounded-md transition-colors duration-150;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-surface-elevated text-text border border-border font-medium py-3 px-6 rounded-md transition-colors duration-150;
+  }
+  
+  .btn-ghost {
+    @apply bg-transparent hover:bg-surface text-text-muted hover:text-text font-medium py-3 px-6 rounded-md transition-colors duration-150;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg shadow-card p-md;
+  }
+  
+  .card-elevated {
+    @apply bg-surface-elevated border border-border rounded-lg shadow-elevated p-md;
+  }
+  
+  .input {
+    @apply bg-surface border border-border rounded-md px-4 py-3 text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+}
